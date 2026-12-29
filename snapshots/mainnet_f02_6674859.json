@@ -1,0 +1,27 @@
+{
+  "network": "filecoin-mainnet",
+  "rpc_source": "https://api.node.glif.io/rpc/v1",
+  "captured_utc": "2026-12-29T13:50:00Z",
+  "chain_head_epoch": 6674859,
+  "f02_balance_attofil": "685870101037096710913064688",
+  "f02_code_cid": "bafk2bzacea5ga7xnnqnr6e4nqjgtijd3ifkglxd3scclhvuzawlymjzda4sgu",
+  "swa_actor_id": "f03835943",
+  "swa_eth_id_address": "0xff000000000000000000000000000000003a8827",
+  "swa_proxy_evm_address": "0x66C11A9F6dfEC3c1557958cF9f575a023EB01421",
+  "sra_proxy_evm_address": "0x0339f205314C8210AF7Cb075d1A96D012e7896a9",
+  "swa_timelock_epochs": 20160,
+  "activation_epoch": 6470280,
+  "epochs_per_quarter": 262974,
+  "this_epoch_reward_attofil": "19529271657446505173",
+  "total_minted_reward_attofil": "414130020557943280933768984",
+  "total_explicit_minted_attofil": "276934111166720062114385",
+  "total_burn_minted_attofil": "992434",
+  "accrued": [
+    {
+      "id": 2,
+      "amount_attofil": "276934111166720062114385"
+    }
+  ],
+  "streams_root_cid": "bafy2bzaceaiuy3q26aqq7x3vganuzizjsarmvwarnefbhetiazr7ztmad4gki",
+  "streams_root_cbor_hex": "83828301851b0d2f13f7789f00003b0000002c44cd474d1a0062ba881b06f05b59d3b200001b0d2f13f7789f0000f68302851b00b1a2bc2ec500001b0000002c44cd474e1a0062ba881b00b1a2bc2ec500001b016345785d8a0000844500a390ea0181824500d3bee9011b0de0b6b3a76400008081824500d3bee9014b003aa18f6ae5505966c5498080"
+}
